@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, Signature
+-dontwarn org.jsoup.**
+-dontwarn okhttp3.**
+-keep class com.xiaoxiong.browser.dsl.** { *; }
